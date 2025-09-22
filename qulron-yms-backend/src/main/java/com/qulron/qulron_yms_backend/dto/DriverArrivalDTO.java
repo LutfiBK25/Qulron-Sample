@@ -1,0 +1,15 @@
+package com.qulron.qulron_yms_backend.dto;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import com.fasterxml.jackson.annotation.JsonInclude;
+import lombok.Data;
+
+@Data
+@JsonInclude(JsonInclude.Include.NON_NULL)
+@JsonIgnoreProperties(ignoreUnknown = true)
+public class DriverArrivalDTO {
+    private int statusCode;
+    private String error;
+    private String message;
+    private String messageCode;
+}

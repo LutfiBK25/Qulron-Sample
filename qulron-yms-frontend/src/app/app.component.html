@@ -1,0 +1,14 @@
+<!-- This is a test button to open the popup -->
+<!-- <button (click)="openPopup()">Open Popup</button> -->
+
+<app-custom-popup></app-custom-popup>
+<app-language-picker
+  *ngIf="showLanguagePicker"
+  (languageSelected)="onLanguageSelected($event)"
+>
+</app-language-picker>
+<ng-container *ngIf="!showLanguagePicker">
+  <ng-container *ngIf="!isLoggedIn">
+    <router-outlet></router-outlet>
+  </ng-container>
+</ng-container>
